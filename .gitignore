@@ -1,0 +1,14 @@
+# Dependencies & editor cache
+**/node_modules/
+**/.showreel-editor/
+
+# Intermediate QA renders
+gemini-neon-popup/qa/stills/
+gemini-neon-popup/qa/fullcheck/
+gemini-neon-popup/qa/v2-check/
+gemini-neon-popup/qa/styleframes/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
